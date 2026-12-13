@@ -31,11 +31,5 @@ npm run dev
 - **添加 Mango 的第 3 个作品**：
   1. 在 `src/data/games.ts` 中新增一条作品配置；
   2. 将新作品的静态构建产物放到 `public/games/<slug>/`（或在 `scripts/sync-games.mjs` 中新增仓库）；
-  3. 推送到 GitHub，Vercel 会自动重新部署！
+  3. 推送到 GitHub 即可完成更新。
 
-## 部署到 Vercel
-
-1. 访问 [vercel.com/new](https://vercel.com/new) 并使用 GitHub 登录；
-2. 选择 `SolitaryMist/MangoSpace` 仓库；
-3. Framework Preset 会自动识别为 **Next.js**，无需额外环境变量；
-4. 点击 **Deploy**，约 1 分钟即可获得可分享的线上访问链接。
