@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { MANGO_GAMES, getGameBySlug } from "@/data/games";
 import { ArcadePlayer } from "@/components/ArcadePlayer";
 
-interface PlayPageProps {
+interface GamePageProps {
   params: Promise<{ slug: string }>;
 }
 
@@ -13,7 +13,7 @@ export function generateStaticParams() {
   }));
 }
 
-export async function generateMetadata({ params }: PlayPageProps): Promise<Metadata> {
+export async function generateMetadata({ params }: GamePageProps): Promise<Metadata> {
   const { slug } = await params;
   const game = getGameBySlug(slug);
 
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: PlayPageProps): Promise<Metad
   };
 }
 
-export default async function PlayGamePage({ params }: PlayPageProps) {
+export default async function GamePage({ params }: GamePageProps) {
   const { slug } = await params;
   const game = getGameBySlug(slug);
 

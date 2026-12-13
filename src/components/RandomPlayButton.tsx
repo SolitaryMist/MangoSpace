@@ -19,7 +19,7 @@ export function RandomPlayButton({
 
   const handleRandomPlay = () => {
     const pick = MANGO_GAMES[Math.floor(Math.random() * MANGO_GAMES.length)];
-    router.push(`/play/${pick.slug}`);
+    router.push(`/${pick.slug}`);
   };
 
   return (

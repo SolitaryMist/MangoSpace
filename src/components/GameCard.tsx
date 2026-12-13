@@ -11,7 +11,7 @@ export function GameCard({ game }: GameCardProps) {
   return (
     <article className="game-card" id={`game-card-${game.slug}`}>
       <Link
-        href={`/play/${game.slug}`}
+        href={`/${game.slug}`}
         className="game-cover-link"
         aria-label={`进入游玩 ${game.title}`}
       >
@@ -49,7 +49,7 @@ export function GameCard({ game }: GameCardProps) {
 
         <div className="game-actions">
           <Link
-            href={`/play/${game.slug}`}
+            href={`/${game.slug}`}
             className="btn btn-tangerine btn-play-main"
             id={`play-btn-${game.slug}`}
           >

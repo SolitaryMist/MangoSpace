@@ -203,7 +203,7 @@ export function ArcadePlayer({ game, otherGames }: ArcadePlayerProps) {
               </div>
             ))}
             <Link
-              href={`/play/${otherGames[0].slug}`}
+              href={`/${otherGames[0].slug}`}
               className="btn btn-tangerine"
               id="arcade-next-game-btn"
             >

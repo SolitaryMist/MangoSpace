@@ -6,10 +6,10 @@
 
 1. **暖暖小屋 (`WarmHome`)** — 三层方屋三角顶 · 广阔草坪与两位好邻居
    - 源码仓库：[SolitaryMist/WarmHome](https://github.com/SolitaryMist/WarmHome)
-   - 在线游玩路径：`/play/warm-home`
+   - 在线游玩路径：`/warm-home`
 2. **石穹迷境 (`StoneDomeMaze`)** — 第一人称 3D 立体迷宫密室逃脱
    - 源码仓库：[SolitaryMist/StoneDomeMaze](https://github.com/SolitaryMist/StoneDomeMaze)
-   - 在线游玩路径：`/play/stone-dome-maze`
+   - 在线游玩路径：`/stone-dome-maze`
 
 两个作品已打包为纯静态前端资源并内置在 `public/games/` 中，无需额外部署后端即可在站点内 **即点即玩、支持全屏与一键重开**。
 
